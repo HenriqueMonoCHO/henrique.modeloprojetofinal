@@ -1,12 +1,12 @@
-package seunomeaqui.modeloprojetofinal.users.services;
+package henrique.modeloprojetofinal.users.services;
 
 import jakarta.persistence.EntityNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import seunomeaqui.modeloprojetofinal.users.dto.UserUpdateEmailDTO;
-import seunomeaqui.modeloprojetofinal.users.dto.UserUpdateNameDTO;
-import seunomeaqui.modeloprojetofinal.users.entities.User;
-import seunomeaqui.modeloprojetofinal.users.repositories.UserRepository;
+import henrique.modeloprojetofinal.users.dto.UserUpdateEmailDTO;
+import henrique.modeloprojetofinal.users.dto.UserUpdateNameDTO;
+import henrique.modeloprojetofinal.users.entities.User;
+import henrique.modeloprojetofinal.users.repositories.UserRepository;
 
 @Service
 @RequiredArgsConstructor

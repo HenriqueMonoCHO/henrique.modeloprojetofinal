@@ -1,4 +1,4 @@
-package seunomeaqui.modeloprojetofinal.users.dto;
+package henrique.modeloprojetofinal.users.dto;
 
 public record UserUpdateEmailDTO(String email) {
 }

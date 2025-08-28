@@ -1,4 +1,4 @@
-package seunomeaqui.modeloprojetofinal.users.entities;
+package henrique.modeloprojetofinal.users.entities;
 
 
 import jakarta.persistence.*;
